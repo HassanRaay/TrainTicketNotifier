@@ -1,0 +1,6 @@
+@TrainTicketNotifier_HostAddress = http://localhost:5124
+
+GET {{TrainTicketNotifier_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
